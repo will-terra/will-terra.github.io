@@ -116,7 +116,7 @@ nav{gap:0 16px}nav a:first-of-type,nav a:nth-of-type(3){display:none}nav button{
 <div>
 <h1>William Terra</h1>
 <p class="lead" data-en="Full stack software engineer in Rio Grande, Brazil. I build web applications with Ruby on Rails, React and PostgreSQL.">Engenheiro de software full stack em Rio Grande, RS. Construo aplicações web com Ruby on Rails, React e PostgreSQL.</p>
-<div class="acts"><a class="btn on" href="#contato" data-en="Get in touch">Entrar em contato</a><a class="btn" href="curriculo-william-terra.pdf" download="William-Terra-Curriculo.pdf" data-en="Résumé (PT)">Baixar currículo</a><a class="btn" href="https://github.com/will-terra">GitHub</a><a class="btn" href="https://www.linkedin.com/in/william-terra-fullstack-ruby-react">LinkedIn</a></div>
+<div class="acts"><a class="btn on" href="#contato" data-en="Get in touch">Entrar em contato</a><a class="btn" id="cv" href="curriculo-william-terra.pdf" download="William-Terra-Curriculo.pdf" data-en="Download résumé">Baixar currículo</a><a class="btn" href="https://github.com/will-terra">GitHub</a><a class="btn" href="https://www.linkedin.com/in/william-terra-fullstack-ruby-react">LinkedIn</a></div>
 </div>
 <img src="foto.jpg?v=2" width="1200" height="1200" alt="Retrato de William Terra, de óculos e barba, sorrindo">
 </div>
@@ -217,11 +217,12 @@ nav{gap:0 16px}nav a:first-of-type,nav a:nth-of-type(3){display:none}nav button{
 <script>
 {
 // O português está no HTML; o inglês, no atributo data-en de cada elemento.
-const els=[...document.querySelectorAll('[data-en]')],btn=document.getElementById('lang'),copy=document.getElementById('copy');
+const els=[...document.querySelectorAll('[data-en]')],btn=document.getElementById('lang'),copy=document.getElementById('copy'),cv=document.getElementById('cv');
 for(const e of els)e.dataset.pt=e.textContent;
 let en=false;
 const set=v=>{en=v;document.documentElement.lang=en?'en':'pt-BR';
 for(const e of els)e.textContent=en?e.dataset.en:e.dataset.pt;
+cv.href=en?'william-terra-resume.pdf':'curriculo-william-terra.pdf';cv.download=en?'William-Terra-Resume.pdf':'William-Terra-Curriculo.pdf';
 btn.textContent=en?'Português':'English';btn.lang=en?'pt-BR':'en';
 try{localStorage.setItem('lang',en?'en':'pt')}catch{}};
 let saved;try{saved=localStorage.getItem('lang')}catch{}
