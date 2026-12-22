@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>William Terra</title>
+<meta name="claude:search" content="Personal portfolio site of William Terra, full stack software engineer working with Ruby on Rails and React. Shows experience, projects with screenshots, selected engineering work with a platform architecture diagram, skills, education and contact links, with a Portuguese and English switch. White, black and vermilion page with large condensed type and a portrait photo.">
+<meta name="description" content="William Terra, engenheiro de software full stack: Ruby on Rails, React e PostgreSQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#141110,#fff6f2);--soft:light-dark(#57504d,#c9bcb6);
+--line:light-dark(#1411102e,#fff6f233);--hot:#ff4a1c;--deep:light-dark(#141110,#231a17);--head:'Sofia Sans Condensed','Arial Narrow',sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Instrument Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,56px)}h3{font-size:28px}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+ul{margin:0;padding:0;list-style:none}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+
+.hero{padding-block:0;position:relative;overflow:clip}
+.hero::before{content:"";position:absolute;inset:0 0 0 64%;background:var(--hot)}
+.hero .in{position:relative}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding-top:14px}
+nav a,nav button{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+nav button{margin-left:auto;font:inherit;font-weight:600;color:#141110;background:none;border:2px solid;border-radius:4px;padding:0 16px;cursor:pointer}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:48px;padding-block:clamp(32px,5vw,72px)}
+.top h1{font-size:clamp(68px,11vw,152px);line-height:.84}
+.lead{font-size:clamp(19px,1.8vw,22px);line-height:1.45;margin-top:28px;max-width:27em}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;border:2px solid var(--ink);font:600 17px 'Instrument Sans',system-ui,sans-serif;text-decoration:none;cursor:pointer;background:var(--bg);color:var(--ink)}
+.btn.on{background:var(--ink);color:var(--bg)}
+.top img{display:block;width:100%;max-width:440px;aspect-ratio:1;object-fit:cover;justify-self:end}
+
+.tix{margin-top:32px}
+.tix article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);grid-template-rows:auto auto 1fr;gap:4px 56px;border-top:2px solid var(--ink);padding:24px 0 32px}
+.tix time{color:var(--soft)}.tix .role{font-weight:600}
+.tix ul{grid-column:2;grid-row:1/4}.tix li+li{margin-top:10px}
+
+.dark{background:var(--deep);color:#fff6f2}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.figs b{display:block;font:800 clamp(52px,9vw,120px)/.9 var(--head);color:var(--hot);white-space:nowrap}
+.figs span{display:block;max-width:20em;margin-top:8px}
+figure{margin:52px 0 0}figcaption{margin-top:14px;color:#cbbdb7;font-size:15px}
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;text-align:center;font-weight:600;line-height:1.25}
+.sys>*{display:grid;place-content:center;min-height:64px;padding:10px;border-radius:4px;background:#fff6f2;color:#141110}
+.sys .w{grid-column:1/-1;background:var(--hot)}
+.sys .more.w{background:none;color:#fff6f2;border:2px dashed #fff6f288}
+.sys .wire.w{min-height:26px;padding:0;background:linear-gradient(#fff6f2,#fff6f2) 50%/3px 100% no-repeat;border-radius:0}
+.dbs{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:none;padding:0;place-content:normal}
+.dbs span{position:relative;background:#fff6f2;padding:38px 8px 20px;border-radius:50%/22px}
+.dbs span::before{content:"";position:absolute;inset:0 0 auto;height:26px;border-radius:50%;background:#d9c9c1}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;margin-top:52px}
+.work article{border-top:2px solid #fff6f255;padding:24px 0 36px}
+.work p{margin-top:10px;color:#dccfc9}.work .tech{color:#fff;font-weight:600}
+
+.feat{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:32px}
+#projetos img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.cards{display:grid;gap:40px 28px;margin-top:52px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cards article{display:flex;flex-direction:column}.three article{border-top:2px solid var(--ink);padding-top:18px}
+#projetos .cards img{aspect-ratio:2;object-fit:cover;object-position:top;margin-bottom:18px}
+#projetos h3+p{margin-top:8px;color:var(--soft)}#projetos .tech{margin-top:10px;font-weight:600}
+.feat h3{font-size:40px}.links{display:flex;flex-wrap:wrap;gap:0 20px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.dip{margin-top:28px;max-width:460px}.dip img{display:block;width:100%;height:auto;border:1px solid var(--line)}.dip figcaption{color:var(--soft)}
+
+dl{margin:32px 0 0}
+dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:4px 32px;padding:16px 0;border-top:2px solid var(--line)}
+dt{font:800 25px/1.15 var(--head)}dd{margin:0;font-size:18px}
+.path{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 64px}
+.path p{margin-top:20px}
+.steps li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:16px;padding:14px 0;border-top:2px solid var(--line)}
+.steps b{display:block}
+
+footer{background:var(--hot);color:#141110}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 64px;align-items:end}
+footer h2{font-size:clamp(52px,8vw,104px)}footer p{margin-top:14px}
+footer li{border-top:2px solid #141110}
+footer li a{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;align-items:center;min-height:56px;padding:10px 0;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+footer li a:hover{text-decoration:underline}
+footer .btn{border-color:#141110;background:#141110;color:#fff;margin-top:24px}
+
+@media(max-width:1000px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+.feat,.two,.three,.four{grid-template-columns:minmax(0,1fr)}
+.top,.work,.path,footer .in,dl div,.tix article{grid-template-columns:minmax(0,1fr)}
+.tix article{grid-template-rows:none}.tix ul{grid-column:1;grid-row:auto;margin-top:12px}
+.hero::before{inset:auto 0 0 40%;height:290px}
+.top{gap:32px;padding-bottom:0}.top img{max-width:300px}
+nav{gap:0 16px}nav a:first-of-type,nav a:nth-of-type(3){display:none}nav button{color:inherit}
+.figs{grid-template-columns:minmax(0,1fr);gap:20px}.figs b{font-size:60px}.figs span{margin-top:4px}
+.sys{grid-template-columns:repeat(2,minmax(0,1fr));font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<nav aria-label="Principal">
+<a href="#experiencia" data-en="Experience">Experiência</a>
+<a href="#projetos" data-en="Projects">Projetos</a>
+<a href="#competencias" data-en="Skills">Competências</a>
+<a href="#contato" data-en="Contact">Contato</a>
+<button id="lang" type="button" lang="en">English</button>
+</nav>
+<div class="top">
+<div>
+<h1>William Terra</h1>
+<p class="lead" data-en="Full stack software engineer in Rio Grande, Brazil. I build web applications with Ruby on Rails, React and PostgreSQL.">Engenheiro de software full stack em Rio Grande, RS. Construo aplicações web com Ruby on Rails, React e PostgreSQL.</p>
+<div class="acts"><a class="btn on" href="#contato" data-en="Get in touch">Entrar em contato</a><a class="btn" href="https://github.com/will-terra">GitHub</a><a class="btn" href="https://www.linkedin.com/in/william-terra-fullstack-ruby-react">LinkedIn</a></div>
+</div>
+<img src="foto.jpg" width="400" height="400" alt="Retrato de William Terra, de óculos e barba, sorrindo">
+</div>
+</div></header>
+
+<main>
+<section class="band" id="experiencia"><div class="in">
+<h2 data-en="Experience">Experiência</h2>
+<div class="tix">
+<article><time data-en="Jan 2026 to present">jan 2026 até hoje</time><h3>Nobe Sistemas</h3><p class="role" data-en="Full stack engineer">Engenheiro full stack</p>
+<ul><li data-en="Multi-tenant ERP for Brazilian city governments: social assistance, procurement, warehouse and assets.">ERP multi-tenant para prefeituras: assistência social, compras, almoxarifado e patrimônio.</li><li data-en="Full features, from PostgreSQL migrations to Hotwire views and RSpec tests.">Funcionalidades completas, das migrations em PostgreSQL às views com Hotwire e aos testes em RSpec.</li><li data-en="Production support on Kubernetes, with safe data migrations across shared databases.">Suporte em produção no Kubernetes, com migrações de dados seguras em bancos compartilhados.</li></ul></article>
+<article><time data-en="May 2025 to Nov 2025">mai 2025 a nov 2025</time><h3>WinsVue</h3><p class="role" data-en="Front-end developer, games startup">Desenvolvedor front-end, startup de games</p>
+<ul><li data-en="Responsive game interfaces in React and TypeScript, alongside Vue.js.">Interfaces de jogos responsivas em React e TypeScript, junto com Vue.js.</li><li data-en="Reusable components for HUDs, menus and inventory systems.">Componentes reutilizáveis para HUDs, menus e inventário.</li><li data-en="Fewer component re-renders and loading times cut by about 25%.">Menos re-renderizações de componentes e tempo de carregamento cerca de 25% menor.</li></ul></article>
+<article><time data-en="Feb 2025 to Nov 2025">fev 2025 a nov 2025</time><h3>FP Leme</h3><p class="role" data-en="Freelance software engineer">Engenheiro de software freelancer</p>
+<ul><li data-en="Payment gateway integrated into a Ruby on Rails application.">Gateway de pagamento integrado a uma aplicação Ruby on Rails.</li><li data-en="Complete payment flows with transaction validation, 25% more efficient.">Fluxos de pagamento completos, com validação de transações e 25% mais eficiência.</li><li data-en="Recurring subscriptions, coupons and automated webhooks.">Assinaturas recorrentes, cupons e webhooks automatizados.</li><li data-en="Production support for integration and data sync issues.">Suporte em produção para integração e sincronização de dados.</li></ul></article>
+<article><time data-en="Nov 2023 to Jan 2025">nov 2023 a jan 2025</time><h3>Compass UOL, Yamaha USA</h3><p class="role" data-en="Front-end engineer">Engenheiro front-end</p>
+<ul><li data-en="React and Next.js features in an English-speaking team across time zones.">Funcionalidades em React e Next.js, em equipe de língua inglesa e fusos diferentes.</li><li data-en="90% test coverage with Jest and Cypress.">90% de cobertura de testes com Jest e Cypress.</li><li data-en="Accessibility improvements following WCAG and ARIA, with site usage up at least 15%.">Melhorias de acessibilidade com WCAG e ARIA, com aumento de pelo menos 15% no uso do site.</li></ul></article>
+</div>
+</div></section>
+
+<section class="band dark" id="trabalho"><div class="in">
+<h2 data-en="Selected work at Nobe Sistemas">Trabalhos em destaque na Nobe Sistemas</h2>
+<div class="figs">
+<div><b>8</b><span data-en="integrated Rails applications on the platform">aplicações Rails integradas na plataforma</span></div>
+<div><b>90%+</b><span data-en="test coverage, enforced with SimpleCov">de cobertura de testes, garantida pelo SimpleCov</span></div>
+<div><b>50 MB</b><span data-en="files processed in the background">por arquivo, processados em segundo plano</span></div>
+</div>
+<figure><div class="sys">
+<span data-en="Social assistance">Assistência social</span><span data-en="Procurement">Compras</span><span data-en="Warehouse">Almoxarifado</span><span data-en="Assets">Patrimônio</span>
+<span class="more w" data-en="and four more Rails applications">e mais quatro aplicações Rails</span>
+<i class="wire w" aria-hidden="true"></i>
+<span class="w" data-en="Sidekiq, with queues isolated per application">Sidekiq, com filas isoladas por aplicação</span>
+<i class="wire w" aria-hidden="true"></i>
+<div class="dbs"><span data-en="City A">Prefeitura A</span><span data-en="City B">Prefeitura B</span><span data-en="City C">Prefeitura C</span></div>
+</div><figcaption data-en="Simplified view of the platform: the applications share one set of PostgreSQL databases per city. City names are illustrative.">Visão simplificada da plataforma: as aplicações compartilham bancos PostgreSQL separados por prefeitura. Os nomes das prefeituras são ilustrativos.</figcaption></figure>
+<div class="work">
+<article><h3 data-en="Upgrade to Rails 8.1 and Ruby 4.0">Atualização para Rails 8.1 e Ruby 4.0</h3><p data-en="I lead the upgrade of the Social Assistance system, the first application in the company's ecosystem to make the move. The base Docker image I built for it is now used by other teams.">Lidero a atualização do sistema de Assistência Social, a primeira aplicação do ecossistema da empresa a fazer a mudança. A imagem Docker base que criei para isso hoje é usada por outras equipes.</p><p class="tech">Rails 8.1, Docker, Solid Cache, Solid Cable, CarrierWave</p></article>
+<article><h3 data-en="CadÚnico integration">Integração com o CadÚnico</h3><p data-en="I designed and built, end to end, the module that imports data from Brazil's national registry for social programs, with sensitive data masking and audit trails for LGPD, the country's data protection law.">Projetei e construí de ponta a ponta o módulo que integra o sistema ao Cadastro Único, com mascaramento de dados sensíveis e trilhas de auditoria para conformidade com a LGPD.</p><p class="tech">Rails, Sidekiq, PostgreSQL</p></article>
+<article><h3 data-en="Background reports and queues">Relatórios e filas em segundo plano</h3><p data-en="I created a reusable pattern for generating PDF and XLSX reports in workers, and isolated Sidekiq queues between applications that share Redis in production.">Criei um padrão reutilizável para gerar relatórios PDF e XLSX em workers e isolei as filas do Sidekiq entre aplicações que compartilham o Redis em produção.</p><p class="tech">Sidekiq, Redis</p></article>
+<article><h3 data-en="Continuous integration">Integração contínua</h3><p data-en="I set up the test pipeline for an application with multiple databases, including restoring a database dump through Git LFS.">Implementei a esteira de testes para uma aplicação com múltiplos bancos, incluindo a restauração de dump via Git LFS.</p><p class="tech">GitHub Actions, PostgreSQL 16, RSpec, SimpleCov</p></article>
+</div>
+</div></section>
+
+<section class="band" id="projetos"><div class="in">
+<h2 data-en="Projects">Projetos</h2>
+<article class="feat"><img src="img/workmachine.webp" width="1440" height="1000" alt="Painel do WorkMachine com rotina do dia, candidaturas por etapa e vagas ordenadas por nota" loading="lazy">
+<div><h3>WorkMachine</h3><p data-en="A free, open source app that organizes a tech job search. It gathers openings from more than 10 sources, scores each one from 0 to 100 against your profile and moves the application board as company emails arrive. It runs on your own computer, and no data goes to a server of mine.">Aplicativo gratuito e de código aberto que organiza a busca de emprego em tecnologia. Reúne vagas de mais de 10 fontes, dá uma nota de 0 a 100 para cada uma conforme o perfil e atualiza o quadro de candidaturas quando chegam e-mails das empresas. Roda no computador de quem usa, sem enviar dados para um servidor meu.</p>
+<p class="tech">Rails 8.1, Hotwire, Solid Queue, Docker</p><p class="links"><a href="https://github.com/will-terra/WorkMachine" data-en="Code on GitHub">Código no GitHub</a></p></div></article>
+<div class="cards two">
+<article><img src="img/yamaha-vibe.webp" alt="Calendário de eventos do Yamaha VIBE" loading="lazy"><h3>Yamaha VIBE Owner's Center</h3><p data-en="Owner area for Yamaha USA. I worked on event management, with a custom calendar and day picker, advanced filters and keyboard navigation.">Área do proprietário da Yamaha USA. Trabalhei na gestão de eventos, com calendário e seletor de datas próprios, filtros avançados e navegação por teclado.</p><p class="tech">React, TypeScript, Material UI, WCAG</p></article>
+<article><img src="img/yamaha-ecommerce.webp" alt="Página de produtos náuticos no e-commerce da Yamaha" loading="lazy"><h3 data-en="Yamaha USA e-commerce">E-commerce da Yamaha USA</h3><p data-en="Reusable components adopted across the store, and front-end integration with a C# CMS for dynamic content.">Componentes reutilizáveis adotados em várias áreas da loja e integração do front-end com um CMS em C#, para gestão dinâmica de conteúdo.</p><p class="tech">React, Material UI, Tailwind CSS, REST</p></article>
+</div>
+<div class="cards four">
+<article><img src="img/lifeapps.webp" alt="Vitrine de calçados da loja NEISH" loading="lazy"><h3 data-en="Accessible e-commerce">E-commerce acessível</h3><p data-en="Technical challenge with WCAG 2.2, AAA contrast and full keyboard and screen reader navigation.">Teste técnico com WCAG 2.2, contraste AAA e navegação completa por teclado e leitor de tela.</p><p class="tech">Next.js, TypeScript, Cypress</p><p class="links"><a href="https://github.com/will-terra/E-commerce-LifeApps-Challenge" data-en="Code on GitHub">Código no GitHub</a><a href="https://e-commerce-life-apps-challenge.vercel.app/" data-en="Live site">Ver no ar</a></p></article>
+<article><img src="img/finance.webp" alt="Extrato do painel financeiro" loading="lazy"><h3>Finance Dashboard</h3><p data-en="Expense tracking dashboard with unit and end-to-end tests.">Painel de controle de despesas, com testes unitários e de ponta a ponta.</p><p class="tech">React, TypeScript, Vitest, Cypress</p><p class="links"><a href="https://github.com/will-terra/finances-dashboard" data-en="Code on GitHub">Código no GitHub</a></p></article>
+<article><img src="img/plants.webp" alt="Página inicial da loja de plantas" loading="lazy"><h3 data-en="Plant store">Loja de plantas</h3><p data-en="Responsive store with user registration and product updates.">Loja responsiva com cadastro de usuários e atualização de produtos.</p><p class="tech">React, React Router, Material UI</p><p class="links"><a href="https://github.com/will-terra/plants-eccomerce" data-en="Code on GitHub">Código no GitHub</a></p></article>
+<article><img src="img/drivers.webp" alt="Tela de busca de corridas do Drivers App" loading="lazy"><h3>Drivers App</h3><p data-en="Driver management with validated forms and unit tests.">Gestão de motoristas com formulários validados e testes unitários.</p><p class="tech">React, Tailwind CSS, Zod, Vitest</p><p class="links"><a href="https://github.com/will-terra/app-drivers-subscription" data-en="Code on GitHub">Código no GitHub</a></p></article>
+</div>
+<div class="cards three">
+<article><h3 data-en="Time clock API">API de controle de ponto</h3><p data-en="Clock-in and clock-out records, background reports and CSV export for payroll. More than 90% test coverage.">Registro de entrada e saída, relatórios em segundo plano e exportação em CSV para a folha de pagamento. Mais de 90% de cobertura de testes.</p><p class="tech">Rails, PostgreSQL, Docker, RSpec</p><p class="links"><a href="https://github.com/will-terra/teste-time-register" data-en="Code on GitHub">Código no GitHub</a></p></article>
+<article><h3 data-en="Menu API">API de cardápios</h3><p data-en="Restaurants with several menus and independent prices, plus bulk JSON import with validation.">Restaurantes com vários cardápios e preços independentes, além de importação em lote por JSON com validação.</p><p class="tech">Rails, PostgreSQL, RSpec</p><p class="links"><a href="https://github.com/will-terra/menu_app" data-en="Code on GitHub">Código no GitHub</a></p></article>
+<article><h3 data-en="Home server on a TV box">Servidor caseiro em uma TV Box</h3><p data-en="An old 1 GB device turned into a server: it filters the home network, handles the camera and powers on the PC through Telegram, with an ESP32 and a relay. The bot has 85 automated tests.">Um aparelho antigo de 1 GB de RAM que virou servidor: filtra a rede da casa, cuida da câmera e liga o PC pelo Telegram, com um ESP32 e um relé. O bot tem 85 testes automatizados.</p><p class="tech">Linux, Python, ESP32, Pi-hole</p></article>
+</div>
+</div></section>
+
+<section class="band" id="competencias"><div class="in">
+<h2 data-en="Skills">Competências</h2>
+<dl>
+<div><dt>Backend</dt><dd data-en="Ruby, Ruby on Rails 7 and 8, REST APIs, Sidekiq, Solid Queue, Node.js, payment integrations, webhooks">Ruby, Ruby on Rails 7 e 8, APIs REST, Sidekiq, Solid Queue, Node.js, integrações de pagamento, webhooks</dd></div>
+<div><dt>Frontend</dt><dd data-en="React, TypeScript, JavaScript, Next.js, Vue.js, Hotwire, Redux, Tailwind CSS, Material UI, accessibility">React, TypeScript, JavaScript, Next.js, Vue.js, Hotwire, Redux, Tailwind CSS, Material UI, acessibilidade</dd></div>
+<div><dt data-en="Databases">Bancos de dados</dt><dd data-en="PostgreSQL (multi-tenant, query optimization, migrations), Redis, MySQL, MongoDB">PostgreSQL (multi-tenant, otimização de consultas, migrations), Redis, MySQL, MongoDB</dd></div>
+<div><dt data-en="Testing">Testes</dt><dd>RSpec, FactoryBot, Capybara, SimpleCov, Jest, Cypress, Vitest</dd></div>
+<div><dt data-en="DevOps and cloud">DevOps e cloud</dt><dd>Docker, Kubernetes, GitHub Actions, AWS, Linux, Heroku</dd></div>
+<div><dt data-en="Languages">Idiomas</dt><dd data-en="Portuguese (native), English (fluent), Spanish (fluent)">Português (nativo), inglês (fluente), espanhol (fluente)</dd></div>
+</dl>
+</div></section>
+
+<section class="band"><div class="in path">
+<div><h2 data-en="Education and background">Formação e trajetória</h2>
+<p data-en="I came to software from gastronomy: I have a degree in the field and worked as a chef until 2023, when I started Software Engineering and joined Compass UOL.">Vim da gastronomia: sou formado na área e trabalhei como chef até 2023, quando comecei Engenharia de Software e entrei na Compass UOL.</p>
+<figure class="dip"><img src="img/diploma.webp" width="1200" height="848" alt="Diploma de Tecnólogo em Gastronomia da UFPel em nome de William Pereira Terra, com o número do documento de identidade coberto" loading="lazy"><figcaption data-en="Gastronomy degree, UFPel, 2019. The ID number is covered.">Diploma de Tecnólogo em Gastronomia, UFPel, 2019. O número do documento está coberto.</figcaption></figure></div>
+<ul class="steps">
+<li><span>2023 – 2027</span><span><b data-en="Software Engineering">Engenharia de Software</b><span data-en="UniCesumar, in progress">UniCesumar, em andamento</span></span></li>
+<li><span>2015 – 2018</span><span><b data-en="Gastronomy">Gastronomia</b><span data-en="Federal University of Pelotas">Universidade Federal de Pelotas</span></span></li>
+<li><span data-en="Certification">Certificação</span><span><b>AWS AI Practitioner</b>AIF-C01, <span data-en="December 2024">dezembro de 2024</span></span></li>
+<li><span data-en="Certification">Certificação</span><span><b>AWS Cloud Practitioner</b>CLF-C02, <span data-en="March 2024">março de 2024</span></span></li>
+</ul>
+</div></section>
+</main>
+
+<footer class="band" id="contato"><div class="in">
+<div><h2 data-en="Contact">Contato</h2><p data-en="Email is the best way to reach me about projects and opportunities.">Para falar de projetos e oportunidades, o melhor caminho é o e-mail.</p><button class="btn" id="copy" type="button" data-en="Copy email">Copiar e-mail</button></div>
+<ul><li><a href="mailto:wpterra@outlook.com"><span data-en="Email">E-mail</span><span id="mail">wpterra@outlook.com</span></a></li>
+<li><a href="https://github.com/will-terra"><span>GitHub</span><span>will-terra</span></a></li>
+<li><a href="https://www.linkedin.com/in/william-terra-fullstack-ruby-react"><span>LinkedIn</span><span>william-terra-fullstack-ruby-react</span></a></li></ul>
+</div></footer>
+
+<script>
+{
+// O português está no HTML; o inglês, no atributo data-en de cada elemento.
+const els=[...document.querySelectorAll('[data-en]')],btn=document.getElementById('lang'),copy=document.getElementById('copy');
+for(const e of els)e.dataset.pt=e.textContent;
+let en=false;
+const set=v=>{en=v;document.documentElement.lang=en?'en':'pt-BR';
+for(const e of els)e.textContent=en?e.dataset.en:e.dataset.pt;
+btn.textContent=en?'Português':'English';btn.lang=en?'pt-BR':'en';
+try{localStorage.setItem('lang',en?'en':'pt')}catch{}};
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+if(saved==='en')set(true);
+btn.addEventListener('click',()=>set(!en));
+copy.addEventListener('click',async()=>{
+try{await navigator.clipboard.writeText('wpterra@outlook.com');copy.textContent=en?'Copied':'Copiado'}
+catch{getSelection().selectAllChildren(document.getElementById('mail'));copy.textContent=en?'Email selected':'E-mail selecionado'}
+setTimeout(()=>copy.textContent=en?copy.dataset.en:copy.dataset.pt,2000)});
+}
+</script>
+</body>
+</html>
